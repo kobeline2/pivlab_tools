@@ -1,6 +1,6 @@
-srcDir  = "/Users/koshiba/Desktop/pivlab_tutorial/frame";
-dstDir  = "/Users/koshiba/Desktop/pivlab_tutorial/proc_frames";
-YL1 = 36; YL2 = 185; XL1 = 180; XL2 = 670;
+srcDir  = "/Users/koshiba/Dropbox/git_ignored/pivlab_tools/data_shared/251219_piv_bad_data/BR08FR20IN/frame";
+dstDir  = "/Users/koshiba/Dropbox/git_ignored/pivlab_tools/data_shared/251219_piv_bad_data/BR08FR20IN/proc_frame";
+YL1 = 50; YL2 = 521; XL1 = 560; XL2 = 1451;
 if ~exist(dstDir,'dir'), mkdir(dstDir); end
 
 files = dir(fullfile(srcDir,'img_*.tif'));

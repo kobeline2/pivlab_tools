@@ -1,5 +1,5 @@
-fnList = {"/Users/koshiba/Desktop/pivlab_tutorial/20241220_212526.avi"};
-outDirList = {"/Users/koshiba/Desktop/pivlab_tutorial/frame"};
+fnList = {"/Users/koshiba/Dropbox/git_ignored/pivlab_tools/data_shared/251219_piv_bad_data/BR08FR20IN/20251210_173208.avi"};
+outDirList = {"/Users/koshiba/Dropbox/git_ignored/pivlab_tools/data_shared/251219_piv_bad_data/BR08FR20IN/frame"};
 
 parfor i = 1:numel(fnList)
     fn     = fnList{i};
